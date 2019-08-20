@@ -1,5 +1,8 @@
 Minutes: 
 
+### 8.19.19
+* Created working Unity-Base branch with Version D of Unity Project Files
+
 ### 8.18.19
 * Recreated projects to add a .gitignore + ensure updated versions of Unity on all
 
