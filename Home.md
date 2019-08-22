@@ -1,4 +1,8 @@
 Minutes: 
+### 8.21.19
+* Discussed image resolutions
+* Started rough drafts of main menu
+* Added basic game logic diagram
 
 ### 8.19.19
 * Created working Unity-Base branch with Version D of Unity Project Files
