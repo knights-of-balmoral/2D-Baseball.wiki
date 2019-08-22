@@ -1,6 +1,6 @@
 Minutes: 
 ### 8.21.19
-* Discussed image resolutions
+* Discussed image resolutions and decided on 1080p
 * Started rough drafts of main menu
 * Added basic game logic diagram
 
