@@ -1,7 +1,7 @@
 Minutes: 
 ### 8.22.19
 * Scenes split and initial main menu rough draft view created
-* Work continuing on different gameplay views
+* Rough draft of batter view done - do we need an artist??
 
 ### 8.21.19
 * Discussed image resolutions and decided on 1080p ( 1920x1080 )
