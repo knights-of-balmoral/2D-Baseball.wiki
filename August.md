@@ -1,7 +1,7 @@
 Minutes:
 
 ### 8.24.19
-* 
+* Updated Wiki
 
 ### 8.23.19
 * Further Menu and batter view work
