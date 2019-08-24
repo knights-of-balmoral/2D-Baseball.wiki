@@ -5,8 +5,8 @@ View the Minutes:
 [September](https://github.com/knights-of-balmoral/2D-Baseball/wiki/September),
 
 Team Members:
-* Baaleras
-* Merremia
+* [Baaleras](https://github.com/Baaleras)
+* [Merremia](https://github.com/Merremia)
 * [Christian/Stryyder](https://github.com/Stryyder)
 
 ## DETAILS:
