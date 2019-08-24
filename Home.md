@@ -6,7 +6,7 @@
 
 ### Team Members:
 * [Baaleras](https://github.com/Baaleras)
-
+`I have only old school game development experience from back in the MUD days. I ran and modified several different MUDS over the years. Mostly experience in C and GCC. No formal training in programming. Lots to learn, but up for a challenge.`
 
 * [Merremia](https://github.com/Merremia)
 
