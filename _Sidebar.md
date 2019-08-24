@@ -1,3 +1,5 @@
 * [Home](https://github.com/knights-of-balmoral/2D-Baseball/wiki)
 * [Baseball Basics](https://github.com/knights-of-balmoral/2D-Baseball/wiki/Baseball-Basics)
 * [Game Logic](https://github.com/knights-of-balmoral/2D-Baseball/wiki/Game-Logic)
+* [August](https://github.com/knights-of-balmoral/2D-Baseball/wiki/August)
+* [September](https://github.com/knights-of-balmoral/2D-Baseball/wiki/September)
