@@ -1,4 +1,11 @@
 Minutes: 
+### 8.24.19
+
+
+### 8.23.19
+* Added horrible player models just to test scaling
+* Further work on Menu Scene
+
 ### 8.22.19
 * Scenes split and initial main menu rough draft view created
 * Rough draft of batter view done - do we need an artist??
