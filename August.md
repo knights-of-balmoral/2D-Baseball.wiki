@@ -12,5 +12,6 @@ Minutes:
 * Batter View Rough Draft - Christian
 
 ### 8.21.19
-* Figuring out the basics of Unity / Github Complete
+* Figuring out the basics of Unity / Github
+* Study of Unity quirks/tools, asset(sprite) resolutions, etc
 * Divided project into scenes to prevent merge conflicts
