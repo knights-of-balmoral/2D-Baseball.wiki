@@ -1,1 +1,16 @@
 Minutes:
+
+### 8.24.19
+* 
+
+### 8.23.19
+* Further Menu and batter view work
+* Horrid test player models added
+
+### 8.22.19
+* Main Menu Work - Baaleras
+* Batter View Rough Draft - Christian
+
+### 8.21.19
+* Figuring out the basics of Unity / Github Complete
+* Divided project into scenes to prevent merge conflicts
