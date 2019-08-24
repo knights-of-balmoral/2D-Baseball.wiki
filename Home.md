@@ -7,7 +7,7 @@ View the Minutes:
 Team Members:
 * Baaleras
 * Merremia
-* Christian
+* [Christian/Stryyder](https://github.com/Stryyder)
 
 ## DETAILS:
 * What: Baseball Game
