@@ -1,5 +1,5 @@
 ## 2D-Baseball 
-#### A Knights of Balmoral Project
+`A Knights of Balmoral Project`
 
 ### View the Minutes:
 [August](https://github.com/knights-of-balmoral/2D-Baseball/wiki/August),
