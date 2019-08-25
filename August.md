@@ -3,6 +3,7 @@ Minutes:
 ### 8.24.19
 * Updated Wiki
 * Accidentally erased previous minutes / No version control for the Wiki!
+* Starting a great [tutorial](https://learn.unity.com/tutorial/) to get a better unity base knowledge - Thanks M!
 
 ### 8.23.19
 * Further Menu and batter view work
