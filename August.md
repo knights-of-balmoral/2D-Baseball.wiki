@@ -1,4 +1,6 @@
 Minutes:
+### 8.26.19
+* Continuing through the tutorial and expanding Unity knowledge-base
 
 ### 8.24.19
 * Updated Wiki
