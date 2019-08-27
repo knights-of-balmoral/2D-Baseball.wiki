@@ -7,4 +7,4 @@
 * Red Arrow = NO on a decision diamond
 
 ### Right-click + Open Image In New Tab to see full size
-![Game-Logic](https://github.com/knights-of-balmoral/2D-Baseball/blob/Unity-Base/img/wiki/game-flow.png)
+![Game-Logic](https://github.com/knights-of-balmoral/2D-Baseball/blob/master/img/wiki/game-flow.png)
