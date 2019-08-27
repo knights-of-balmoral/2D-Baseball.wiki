@@ -1,4 +1,7 @@
 Minutes:
+### 8.27.19
+* Stryyder is on step 8 / 16 of the tutorial. Hope to get to at least 10 tonight.
+
 ### 8.26.19
 * Continuing through the tutorial and expanding Unity knowledge-base
 
