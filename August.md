@@ -1,4 +1,7 @@
 Minutes:
+### 8.28.19
+* Adjusted wiki to only point to master branch for images to prevent links from breaking
+
 ### 8.27.19
 * Stryyder is on step 8 / 16 of the tutorial. Hope to get to at least 10 tonight.
 * Updated game-logic diagram
