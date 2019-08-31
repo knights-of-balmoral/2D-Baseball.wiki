@@ -1,4 +1,7 @@
 Minutes:
+### 8.31.2019
+* Study continues as we work out the trickiness of Unity
+
 ### 8.28.19
 * Adjusted wiki to only point to master branch for images to prevent links from breaking
 
