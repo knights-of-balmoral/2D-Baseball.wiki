@@ -1,6 +1,7 @@
 Minutes:
 ### 8.31.2019
 * Study continues as we work out the trickiness of Unity
+* Watched a YouTube video specific to [animation](https://www.youtube.com/watch?v=hkaysu1Z-N8) to solidify the concepts from the tutorial
 
 ### 8.28.19
 * Adjusted wiki to only point to master branch for images to prevent links from breaking
