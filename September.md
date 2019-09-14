@@ -7,7 +7,8 @@ Minutes:
 
 `score = PlayerPrefs.GetInt("score", [default]);`
 
-`OnDestroy(), Start(), etc`
+OnDestroy(), Start(), etc
+Can stuff an XML into PlayerPrefs also which can hold lots more data as a string
 
 ### 9.10.2019
 * Real life work has kept me from making any progress - but Saturday might provide an opportunity to keep going
