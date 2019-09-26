@@ -1,4 +1,6 @@
 Minutes:
+### 9.25.2019
+* "Real Life" work has taken over and pushed this slightly to the side, but Stryyder is still absorbing information on Unity and C#.
 
 ### 9.14.2019
 * Watched [a video](https://www.youtube.com/watch?v=WchH-JCwVI8) that discusses data preservation between scenes and the Singleton Design Pattern
