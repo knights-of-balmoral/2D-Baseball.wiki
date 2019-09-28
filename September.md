@@ -1,4 +1,8 @@
 Minutes:
+### 9.28.2019
+* Switching to Godot engine as the editor itself is just so much leaner, faster, and easier to use
+* time to start learning Python-like GDScripting
+
 ### 9.25.2019
 * Absorbing information on Unity and C#.
 
