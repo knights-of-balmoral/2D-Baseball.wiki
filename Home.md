@@ -1,10 +1,6 @@
 ## 2D-Baseball 
 `A Knights of Balmoral Project`
 
-### View the Minutes:
-[August](https://github.com/knights-of-balmoral/2D-Baseball/wiki/August),
-[September](https://github.com/knights-of-balmoral/2D-Baseball/wiki/September),
-
 ### Team Members:
 * [Baaleras](https://github.com/Baaleras)
 `I have only old school game development experience from back in the MUD days. I ran and modified several different MUDS over the years. Mostly experience in C and GCC. No formal training in programming. Lots to learn, but up for a challenge.`
