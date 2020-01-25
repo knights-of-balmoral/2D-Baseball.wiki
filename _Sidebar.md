@@ -2,6 +2,8 @@
 * [Baseball Basics](https://github.com/knights-of-balmoral/2D-Baseball/wiki/Baseball-Basics)
 * [Game Logic](https://github.com/knights-of-balmoral/2D-Baseball/wiki/Game-Logic)
 * [Issue Log](https://github.com/knights-of-balmoral/2D-Baseball/wiki/Issue-Log)
+* [February 2020](https://github.com/knights-of-balmoral/2D-Baseball/wiki/February-2020)
+* [January 2020](https://github.com/knights-of-balmoral/2D-Baseball/wiki/January-2020)
 * [December 2019](https://github.com/knights-of-balmoral/2D-Baseball/wiki/December-2019)
 * [November 2019](https://github.com/knights-of-balmoral/2D-Baseball/wiki/November-2019)
 * [October 2019](https://github.com/knights-of-balmoral/2D-Baseball/wiki/October-2019)
