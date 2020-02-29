@@ -1,4 +1,7 @@
 Minutes:
+### 2.29.2020
+* Added a hit animation and overhead view when the ball is hit - The plan is to continue perfecting this simple hit until it feels right.
+
 ### 2.22.2020
 * Added strike zone template for testing pitch variance
 * Working on more frames and scaling for the batter swing
