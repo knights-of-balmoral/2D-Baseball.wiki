@@ -8,7 +8,7 @@
 * [Merremia](https://github.com/Merremia)
 
 
-* [Christian/Stryyder](https://github.com/Stryyder)
+* [Christian](https://github.com/Stryyder)
 `I'm a new coder currently attending a coding boot camp. My focus is web development, but I've found myself bored of playing games and I'm dying to make one instead. I'm fairly new to front-end style web development, but I'm looking to build something collaboratively because I think it would be extremely educational from a project construction and collaboration standpoint.`
 
 ### DETAILS:
