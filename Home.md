@@ -22,10 +22,6 @@
 
 ## Why Baseball?
 
-First of all, if this were 30 years ago, nobody would bother asking this. People used to like baseball. I (Christian) still do! I love it! But that's not why we're doing it.
-
 Baseball has a very defined set of rules already. My focus for this project is not to develop a new game to sell, but rather to figure out all those pesky pieces in between that nobody seems to be talking about at a low enough level.
 
-E.G. How to collaborate on GitHub, communicate with your team members, track progress, assign and complete tasks, and if all goes well, how to actually go about improving and publishing the finished product, and patching it moving forward to something like Steam
-
-With baseball as a model to use, we won't need to spend time trying to come up with how the game itself works. That way we can focus on how to build it from the ground up. It's sort of like having the picture on the outside of a puzzle box. We know what the picture looks like. Let's put it together... together. The 4 team members are the corner pieces.
+With baseball as a model to use, we won't need to spend time trying to come up with how the game itself works. That way we can focus on how to build it from the ground up. 
