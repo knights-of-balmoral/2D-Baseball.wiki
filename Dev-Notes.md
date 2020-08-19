@@ -1,0 +1,9 @@
+- Bounce Markers for ball bouncing
+- Sound feedback on high fly balls/walls
+- Allow ball to go out of view on high pop flies
+- shadow on pitch
+- feedback for ball status / foul / etc (center screen black/white?)
+- left-handedness
+- fielder control / nearest player on hit?
+- global ball state rework
+- fielder animations (not all the same or it will look weird)
